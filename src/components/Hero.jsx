@@ -1,9 +1,9 @@
 import { useLanguage } from '../i18n/LanguageContext'
 import Button from './ui/Button'
 
-/** Kuvasarakkeen korkeus (header + alapalkki vähennettynä) */
+/** Puhelimessa lyhyt rajaus, leveällä näytöllä koko hero-korkeus. */
 const imageHeight =
-  'min-h-[min(54vh,520px)] lg:h-[calc(100dvh-5.25rem-4.5rem)] lg:min-h-[600px]'
+  'h-[min(70vw,420px)] lg:h-[calc(100dvh-5.25rem-4.5rem)] lg:min-h-[600px]'
 
 export default function Hero() {
   const { content } = useLanguage()
@@ -46,7 +46,7 @@ export default function Hero() {
               <img
                 src={hero.imageSrc}
                 alt={hero.imageAlt}
-                className="h-full w-auto max-w-none object-contain object-bottom"
+                className="h-full w-full object-cover object-[center_18%] lg:w-auto lg:max-w-none lg:object-contain lg:object-bottom"
                 decoding="async"
               />
             </div>
