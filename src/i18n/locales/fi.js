@@ -1,6 +1,6 @@
 const fi = {
   meta: {
-    title: 'Stand-up yritystilaisuuksiin | Koomikko',
+    title: 'Huumoria ja naurua yksityis- ja yritysjuhliin',
     description:
       'Stand-up koomikko yritystilaisuuksiin — pikkujoulut, kesäpäivät ja asiakastilaisuudet. Pyydä tarjous tänään.',
   },
@@ -52,7 +52,7 @@ const fi = {
     ctaPrimary: 'Tarkista saatavuus',
     ctaSecondary: 'Katso keikkakalenteri',
     imageAlt: 'Harri Muikkula promokuvassa',
-    imageSrc: '/images/promo-hero.png',
+    imageSrc: '/images/promo-hero.jpg',
     photoCredit: 'Janne Oravisto',
   },
 
@@ -61,14 +61,10 @@ const fi = {
     imageSrc: '/images/about-harri.png',
     imageAlt: 'Harri Muikkula hymyilee, vihreä paita — ammattikuva',
     paragraphs: [
-      'Olen jalkani Helsinkiin betonoinut oululainen koomikko, jonka lavaenergia peittoaa ruuhkavuodet ja kahden pienen lapsen aiheuttamat univelat. Tarinani koukuttavat ja sitovat yleisön nauru-umpisolmuun – joka toivottavasti aukeaa viimeistään kotimatkalla.',
-      'Olen esiintynyt klubeilla ympäri Suomen Rovaniemeltä Helsinkiin, ja minulla on kokemusta myös kansainvälisistä ympyröistä – olen keikkailut Malesiassa ja Singaporessa.',
-      'Minut on valittu esiintymään arvostettuun Suomen Stand Up Clubin järjestämään Vuoden Tulokas -kisaan.',
+      'Olen jalkani Helsinkiin betonoinut oululainen koomikko, joka on lavalla kuin kotonaan: välillä terävä, välillä aivan ulapalla. Tämä kahden pienen lapsen isä ammentaa juttunsa loputtoman tuntuisten ruuhkavuosiensa arjesta. Kun asiat eivät mene toivotusti, kun kaikki ei mene niin kuin toivoisi, helpotusta tuovat lohdutuksen sanat: "No, ainakin tästä saa stand-up-matskua!"',
+      'Olen esiintynyt klubeilla ympäri Suomen, Rovaniemeltä Helsinkiin, ja minulla on kokemusta myös kansainvälisistä ympyröistä – olen keikkailut Malesiassa ja Singaporessa.',
+      'Minut valittiin esiintymään arvostettuun Suomen Stand Up Clubin järjestämään Vuoden Tulokas -kisaan vuonna 2026. Osallistun myös Vuoden Tulokas -kiertueelle vuonna 2027.',
     ],
-    highlightImage: {
-      src: '/images/vuoden-tulokas-2026.png',
-      alt: 'Harri Muikkula Vuoden Stand Up Tulokas 2026 -kilpailun promokuva',
-    },
   },
 
   intro: {
@@ -76,7 +72,6 @@ const fi = {
     paragraphs: [
       'Tärkeässä tilaisuudessasi stand-up ei saa olla arvailua. Esiintyjän tulee osata lukea yleisöä, kunnioittaa tapahtumaasi ja tuoda tilanteeseen sopivaa, terävää huumoria.',
       'Minulle on tuttua esiintyä vaikkapa yritystapahtumissa ja häissä. Jokainen keikka räätälöidään yleisölle ja tilaisuuden tunnelmaan sopivasti.',
-      'Voin tuoda esitykseen myös musikaalisen elementin kitaran muodossa. Halutessasi teen kappaleen esimerkiksi yrityksesi vuosikertomuksesta tai vaikkapa synttärisankarista.',
       'Voin toimia myös tapahtumasi juontajana (stand-up-esityksen kanssa tai ilman). Minulla on kokemusta useista yli 300 hengen tapahtuman juontamisesta.',
     ],
     stats: [
@@ -93,6 +88,12 @@ const fi = {
     imagesTitle: 'Keikkakuvia',
     addVideoLink: 'Lisää YouTube- tai Vimeo-linkki',
     shortClips: [
+      {
+        id: 'klippi-6',
+        title: 'Kun yksi kirjain kertoo enemmän kuin tuhat sanaa',
+        platform: 'youtube',
+        videoId: 'https://www.youtube.com/shorts/RelqXTqWrTA',
+      },
       {
         id: 'klippi-2',
         title: 'Minulle on tärkeää soitella mummolle',

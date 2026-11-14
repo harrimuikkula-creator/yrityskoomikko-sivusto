@@ -57,7 +57,7 @@ export default function Intro() {
 
         <div className="section-divider my-12 md:my-14" />
 
-        <div className="grid items-start gap-8 lg:grid-cols-[13.5rem_minmax(0,1fr)_13.5rem] lg:gap-10 xl:grid-cols-[15rem_minmax(0,1fr)_15rem] xl:gap-12">
+        <div className="grid items-start gap-8 lg:grid-cols-[13.5rem_minmax(0,1fr)] lg:gap-10 xl:grid-cols-[15rem_minmax(0,1fr)] xl:gap-12">
           {about.imageSrc && (
             <figure className={`relative mx-auto lg:mx-0 ${aboutImageWidth}`}>
               <AboutImageFrame
@@ -90,15 +90,6 @@ export default function Intro() {
             ))}
           </div>
 
-          {about.highlightImage && (
-            <figure className={`mx-auto shrink-0 lg:mx-0 lg:justify-self-end ${aboutImageWidth}`}>
-              <AboutImageFrame
-                src={about.highlightImage.src}
-                alt={about.highlightImage.alt}
-                objectPosition="object-center"
-              />
-            </figure>
-          )}
         </div>
       </div>
     </section>

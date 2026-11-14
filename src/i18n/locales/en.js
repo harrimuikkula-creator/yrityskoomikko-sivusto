@@ -52,7 +52,7 @@ const en = {
     ctaPrimary: 'Check availability',
     ctaSecondary: 'View gig calendar',
     imageAlt: 'Harri Muikkula in a promo photo',
-    imageSrc: '/images/promo-hero.png',
+    imageSrc: '/images/promo-hero.jpg',
     photoCredit: 'Janne Oravisto',
   },
 
@@ -61,23 +61,18 @@ const en = {
     imageSrc: '/images/about-harri.png',
     imageAlt: 'Harri Muikkula smiling in a green shirt — professional portrait',
     paragraphs: [
-      'From the chilly north of Finland, I bring boundless stage energy that completely wipes out the exhaustion that comes from being a dad of two little boys. Basically, I have enough kids, but not enough time. My addictive stories will draw you in and tie you into a tight knot of laughter—which will hopefully loosen up by the time you\'re heading back home.',
-      'I\'ve performed at clubs across Finland from Rovaniemi to Helsinki, and I also have international experience — I\'ve gigged in Malaysia and Singapore.',
-      'I have been selected to perform in the prestigious Vuoden Tulokas (Newcomer of the Year) competition organised by the Finnish Stand Up Club.',
+      'I\'m an Oulu-born comedian with my feet now firmly planted in Helsinki, and on stage I feel right at home — sharp one minute, completely lost the next. This dad of two small kids draws his material from the seemingly endless rush of family life. When plans fall apart, there is always the consolation: "Well, at least this makes stand-up material!"',
+      'I\'ve performed at clubs across Finland, from Rovaniemi to Helsinki, and I also have international experience — I\'ve gigged in Malaysia and Singapore.',
+      'I was selected to perform in the prestigious Vuoden Tulokas (Newcomer of the Year) competition organised by the Finnish Stand Up Club in 2026. I\'ll also be taking part in the Vuoden Tulokas tour in 2027.',
     ],
-    highlightImage: {
-      src: '/images/vuoden-tulokas-2026.png',
-      alt: 'Promotional image of Harri Muikkula for the Vuoden Stand Up Tulokas 2026 competition',
-    },
   },
 
   intro: {
     title: 'Humour that works in every setting.',
     paragraphs: [
-      'At an important event, stand-up cannot be guesswork. The performer must be able to read the audience, respect your occasion, and bring sharp humour suited to the moment.',
-      'I am used to performing at corporate events, weddings, and similar occasions. Every gig is tailored to the audience and the mood of the event.',
-      'I can also add a musical element with guitar. If you wish, I can write a song—for example about your company’s year in review or the birthday guest of honour.',
-      'I can also host your event (with or without a stand-up set). I have experience hosting several events with over 300 guests.',
+      'At an important event, stand-up cannot be guesswork. The set has to respect the occasion — and still land.',
+      'Corporate events, weddings and the like are familiar ground. I tailor every gig to the audience and the mood of the evening.',
+      'I can also host your event, with or without a stand-up set. I have hosted several events of more than 300 guests.',
     ],
     stats: [
       { value: '250+', label: 'Gigs' },
@@ -93,6 +88,12 @@ const en = {
     imagesTitle: 'Gig photos',
     addVideoLink: 'Add a YouTube or Vimeo link',
     shortClips: [
+      {
+        id: 'klippi-6',
+        title: 'When one letter says more than a thousand words',
+        platform: 'youtube',
+        videoId: 'https://www.youtube.com/shorts/RelqXTqWrTA',
+      },
       {
         id: 'klippi-2',
         title: 'It matters to me to call my grandma',
