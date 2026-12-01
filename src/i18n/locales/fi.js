@@ -160,6 +160,15 @@ const fi = {
         role: '',
         company: '',
       },
+      {
+        quotes: [
+          'Harri oli ennakkoon valmistautunut ja selvittänyt juuri meidän työyhteisön erityispiirteitä ja sisäpiirivitsejä, mikä nauratti tietysti meitä eniten!',
+          'Oli kivaa, että stand upin lisäksi Harri myös juonsi meidän illan muun ohjelman, ja teki sen ihanan rennolla otteella.',
+        ],
+        author: 'SPR keskustoimisto pikkujoulut',
+        role: '',
+        company: '',
+      },
     ],
   },
 
