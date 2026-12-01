@@ -160,6 +160,15 @@ const en = {
         role: '',
         company: '',
       },
+      {
+        quotes: [
+          'Harri had prepared in advance and looked into the particular quirks and inside jokes of our workplace, which of course made us laugh the most!',
+          'It was nice that, in addition to the stand-up, Harri also hosted the rest of our evening\'s program, and did it with a wonderfully relaxed touch.',
+        ],
+        author: 'Finnish Red Cross headquarters Christmas party',
+        role: '',
+        company: '',
+      },
     ],
   },
 
