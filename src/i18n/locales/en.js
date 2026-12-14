@@ -169,6 +169,13 @@ const en = {
         role: '',
         company: '',
       },
+      {
+        quote:
+          'He\'s very friendly and equally funny in both English and Finnish. Both events were full of laughter and joy – I would highly recommend Harri for company events.',
+        author: 'Celina Rellahan',
+        role: 'Executive Assistant',
+        company: 'Forcepoint',
+      },
     ],
   },
 
